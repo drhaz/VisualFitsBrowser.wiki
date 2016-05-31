@@ -7,8 +7,8 @@ The VisualFitsBrowser is a tool to help anybody working with large amounts of fi
 1. List all files in a directory and automatically detect the arrival of new files.
 2. Add, edit,display, and print comments for each FITS file, without modifying the content of a file. 
 3. Display images in ds9, either on demand, or automatically when a new file arrives. 
-4. Provide a tool box to quickly inspect images. At this time, the following tools are implemented:
- * Quickly browse through the primary image header
+4. Provide [[The Toolbox]] to quickly inspect or analyze images. At this time, the following tools are implemented:
+ * Quickly browse through the primary image header.
 
 
 
