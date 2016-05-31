@@ -1,4 +1,14 @@
-Welcome to the VisualFitsBrowser wiki!
+#Welcome to the VisualFitsBrowser wiki!
 
-The user manual will go here some day.
+##Function overview
+
+The VisualFitsBrowser is a tool to help anybody working with large amounts of fits files. This could be in a lab setting, observatory environment, or downstream data reduction. There are a few key features:
+
+1. List all files in a directory and automatically detect the arrival of new files.
+2. Add, edit,display, and print comments for each FITS file, without modifying the content of a file. 
+3. Display images in ds9, either on demand, or automatically when a new file arrives. 
+4. Provide a tool box to quickly inspect images. At this time, the following tools are implemented:
+ * Quickly browse through the primary image header
+
+
 
