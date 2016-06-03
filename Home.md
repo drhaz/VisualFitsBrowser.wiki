@@ -1,5 +1,5 @@
 #Welcome to the VisualFitsBrowser wiki!
-
+[[https://github.com/drhaz/VisualFitsBrowser/blob/master/Documentation/images/VisualFitsBrowser-main.png]]
 ##Function overview
 
 The VisualFitsBrowser is a tool to help anybody working with large amounts of fits files. This could be in a lab setting, observatory environment, or downstream data reduction. There are a few key features:
