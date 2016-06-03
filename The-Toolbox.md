@@ -6,3 +6,5 @@ Implemented Actions are:
 
 ## Display the FITS header. 
 When clicking this button, the primary fits header of the selected image will be shown in read only mode. When moving the cursor onto a given location in the header, the display will move to the same line number for the next opened fits header. 
+
+[[https://github.com/drhaz/VisualFitsBrowser/blob/master/Documentation/images/VisualFitsBrowser-ToolbaxFits.png]]
