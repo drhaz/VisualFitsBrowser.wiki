@@ -1,15 +1,7 @@
-# Binary download
+# This wiki has moved
 
-To install: Download the latest release .jar file from the Release folder. The direct link to version 1.2 should be:
+The VisualFitsBrowser documentation is now maintained in the code repository and published at:
 
-https://github.com/drhaz/VisualFitsBrowser/blob/master/Releases/VisualFitsBrowser-1.2-SNAPSHOT-jar-with-dependencies.jar?raw=true
+**[https://drhaz.github.io/VisualFitsBrowser/installation/](https://drhaz.github.io/VisualFitsBrowser/installation/)**
 
-To start the VisualFitsBrowser, execute on your computer:
-
-java -jar VisualFitsBrowser-1.2-SNAPHSHOT-jar-with-dependencies.jar
-
-replace the version number / name of the jar file with the file you actually downloaded.
-
-#Work from the sources
-
-To be written.
+The source of these pages is the [`docs/` folder](https://github.com/drhaz/VisualFitsBrowser/tree/master/docs) of the repository. Corrections are welcome as pull requests.

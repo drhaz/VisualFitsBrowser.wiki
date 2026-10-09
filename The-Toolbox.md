@@ -1,10 +1,7 @@
-#The Toolbox
+# This wiki has moved
 
-The toolbox is a set a of utilities designed to work on a (or a set of files) selected int he Filebrowser. The Toolbox can be made visible in the File-> Show Toolbox menu. Located on the left side of the Toolbox window are buttons to start an action on selected file browser images. The right side of the toolbox frame will output the results of the action. 
+The VisualFitsBrowser documentation is now maintained in the code repository and published at:
 
-Implemented Actions are:
+**[https://drhaz.github.io/VisualFitsBrowser/user-guide/toolbox/](https://drhaz.github.io/VisualFitsBrowser/user-guide/toolbox/)**
 
-## Display the FITS header. 
-When clicking this button, the primary fits header of the selected image will be shown in read only mode. When moving the cursor onto a given location in the header, the display will move to the same line number for the next opened fits header. 
-
-[[https://github.com/drhaz/VisualFitsBrowser/blob/master/Documentation/images/VisualFitsBrowser-ToolbaxFits.png]]
+The source of these pages is the [`docs/` folder](https://github.com/drhaz/VisualFitsBrowser/tree/master/docs) of the repository. Corrections are welcome as pull requests.
